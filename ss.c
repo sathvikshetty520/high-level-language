@@ -11,6 +11,8 @@ float d(float a,float b)
     {
         float s=a/b;
         return s;
+    }
+}
 int main()
 {
     float sum,a,b;
